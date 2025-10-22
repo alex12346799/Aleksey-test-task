@@ -33,7 +33,7 @@ public class CacheService {
             return posts;
 
         } catch (Exception e) {
-            log.error("Кэш обновлён — сохранено {} постов.", e.getMessage());
+            log.error("Ошибка при получении кэша: {}", e.getMessage());
             return null;
         }
     }
@@ -42,7 +42,7 @@ public class CacheService {
         try {
             this.posts = newPosts;
             this.lastUpdateTime = System.currentTimeMillis();
-            log.info("Кэш обновлён. Сохранено объявлений: {}", newPosts.size());
+            log.info("Сохранено объявлений: {}", newPosts.size());
         } catch (Exception e) {
             log.error("Ошибка при сохранении кэша: {}", e.getMessage());
         }

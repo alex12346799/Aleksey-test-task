@@ -8,9 +8,9 @@ spring:
     cache: false
 app:
   lalafo:
-    base-url: "https://lalafo.kg/"
+    base-url: "https://lalafo.kg/bishkek"
     pages-to-scan: 10
     max-items: 100
-    delay-ms: 150
+    delay-ms: 500
     timeout-ms: 15000
     cache-ttl-min: 15
